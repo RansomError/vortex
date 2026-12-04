@@ -25,6 +25,8 @@ No registry changes, driver installation, administrator access, or network conne
 
 The GitHub Actions workflow builds a self-contained Windows x64 executable on every push to the main branch and on manual workflow dispatch. Download it from the workflow run's **Artifacts** section.
 
+The published executable is a compressed self-contained single file.
+
 ## Compatibility
 
 - Windows 10/11 x64
